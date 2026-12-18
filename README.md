@@ -4,5 +4,5 @@ Privacy policy and support pages for the Headroom app, served by GitHub Pages.
 
 ## App Store link tracking
 
-`index.html` links to the App Store page with `ct=headroom-site` (campaign name). To see those visits under App Analytics > Campaigns, add the team's provider token as `pt=<token>` (App Store Connect > Analytics > Campaigns > create a campaign link shows it). Without `pt`, the visits still appear as "Web referrer" in App Analytics sources.
+`index.html` links to the App Store with the provider token (`pt=129344259`) and a campaign name (`ct=headroom-site`, plus `headroom-site-team`, `-runners` and `-lifters` for the three custom product pages), so visits show under App Analytics > Campaigns.
 Custom product page links (`?ppid=...`) were added after Apple approved all three pages (Team sports, Runners, Lifters).
